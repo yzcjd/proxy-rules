@@ -1,5 +1,5 @@
 # 作者为电报@yzcjd，2026/4/14
-
+# 用AI写的，似乎总是导致延迟高、国内网站无法联网
 
 mixed-port: 7890
 allow-lan: false
