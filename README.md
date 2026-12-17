@@ -1,3 +1,5 @@
+
+
 ##### 备注 1：测速链接不同只是为了方便自动选择，测试结果延迟高低对节点无影响。
 ##### 备注 2：Clash 规则其他软件也可套用，包括 singbox，已标出例外。暂未给其他软件写规则，对应的分流应该会自动适配。（singbox 偶尔不兼容）
 
@@ -101,7 +103,7 @@ https://raw.githubusercontent.com/yzcjd/proxy-rules/main/clash.load.ini
 https://raw.githubusercontent.com/yzcjd/proxy-rules/main/clash.v2fly.ini
 .
 #### 特点
-##### Sagernet 默认测速链接（https），真实延迟，避免机场劫持测速结果 ；
+##### SagerNet 默认测速链接（https），真实延迟，避免机场劫持测速结果 ；
 ##### 该规则 surfboard 不可套用（内含 https 测速链接）。
 .
 
